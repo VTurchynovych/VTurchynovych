@@ -4,10 +4,11 @@
 
 I work with marketplace catalogs, inventory, orders and returns. My favorite problems start with two systems telling different stories about the same product. I use JTL-Wawi, Amazon Seller Central, eBay and Shopify in my day-to-day work. I use Codex and Claude Code to build and test small tools.
 
-## Eight problems you can reproduce
+## Nine problems you can reproduce
 
 | Question | Project | What to try |
 |---|---|---|
+| Is there time to finish a video call before the room closes? | [Venue fit](https://github.com/VTurchynovych/venue-fit-evals) · Python, SQLite | Compare 20 fictional cases. Check a five-minute break, disputed call rules or a closure at midnight in the PL/EN demo. |
 | What if a customer replies before a reminder goes out? | [Quote follow-up](https://github.com/VTurchynovych/quote-follow-up) · n8n, JavaScript | Open the PL/EN demo and toggle a reply or booking. Three candidates become one draft. |
 | Can every accessory fit the same model? | [Fitment Explorer](https://github.com/VTurchynovych/fitment-explorer) · Python, SQLite, JavaScript | Launch the app and compare two revisions. Inspect why an apparently similar model is missing from the shared list. |
 | Can a longer planning period mean buying less? | [Replenishment workbench](https://github.com/VTurchynovych/replenishment-workbench) · Python | Change the review period from 7 to 10 days. A delivery enters the window and the suggested order falls from 12 to 6. |
