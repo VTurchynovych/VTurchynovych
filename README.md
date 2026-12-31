@@ -4,10 +4,11 @@
 
 I work with marketplace catalogs, inventory, orders and returns. My favorite problems start with two systems telling different stories about the same product. I use JTL-Wawi, Amazon Seller Central, eBay and Shopify in my day-to-day work. I use Codex and Claude Code to build and test small tools.
 
-## Nine problems you can reproduce
+## Ten problems you can reproduce
 
 | Question | Project | What to try |
 |---|---|---|
+| Can 120 units balance while six notebooks land on the wrong SKU? | [Cutover audit](https://github.com/VTurchynovych/cutover-audit) · Node.js, SQLite | Switch between four trial loads in the PL/EN viewer. Inspect the colour swap, missing key and stale snapshot. |
 | Is there time to finish a video call before the room closes? | [Venue fit](https://github.com/VTurchynovych/venue-fit-evals) · Python, SQLite | Compare 20 fictional cases. Check a five-minute break, disputed call rules or a closure at midnight in the PL/EN demo. |
 | What if a customer replies before a reminder goes out? | [Quote follow-up](https://github.com/VTurchynovych/quote-follow-up) · n8n, JavaScript | Open the PL/EN demo and toggle a reply or booking. Three candidates become one draft. |
 | Can every accessory fit the same model? | [Fitment Explorer](https://github.com/VTurchynovych/fitment-explorer) · Python, SQLite, JavaScript | Launch the app and compare two revisions. Inspect why an apparently similar model is missing from the shared list. |
