@@ -2,9 +2,17 @@
 
 **E-commerce operations · Product data · Workflow automation**
 
-I work with marketplace catalogs, inventory, orders and returns. My favorite problems start with two systems telling different stories about the same product. I use JTL-Wawi, Amazon Seller Central, eBay and Shopify in my day-to-day work. I use Codex and Claude Code to build and test small tools.
+I work with marketplace catalogs, inventory, orders and returns. My favorite problems start with two systems telling different stories about the same product. I use JTL-Wawi, Amazon Seller Central, eBay and Shopify in my day-to-day work. I use Codex and Claude Code to build and test automation tools.
 
-## Ten problems you can reproduce
+## Main project · [Order Casebook](https://github.com/VTurchynovych/order-casebook)
+
+A shop marks an order as shipped. The carrier only has a label. Can support tell the buyer the parcel is on its way?
+
+Open the [English and Polish demo](https://github.com/VTurchynovych/order-casebook/raw/refs/heads/main/demo.html) locally. Test a claim on BK-4101, add a collection scan and compare the two decisions. The full Python and SQLite application also imports carrier CSV files, keeps review history and catches stale changes across tabs.
+
+[Requirements](https://github.com/VTurchynovych/order-casebook/blob/main/docs/REQUIREMENTS.md) · [24 proposal checks](https://github.com/VTurchynovych/order-casebook/blob/main/examples/claims.csv) · [Next milestone: split shipments](https://github.com/VTurchynovych/order-casebook/blob/main/docs/ROADMAP.md)
+
+## Ten smaller projects
 
 | Question | Project | What to try |
 |---|---|---|
